@@ -1,64 +1,63 @@
-# 📘 Learning Notes: [Title]
+**Source:** [title]
 
-**Source:** [Lecture / transcript / book, with link or file name]  
-**Date:** [YYYY-MM-DD]
+**Period covered:** [as stated in the source]
 
-<!--
-RULES FOR FILLING IN (delete before sharing)
-1. Use only information in the source. Do not add facts or assume anything.
-2. Keep dates, figures and claims as the source states them.
-3. Fix misspelled or misheard words like this, at first use: Original (corrected: Right word).
-4. If you cannot tell what a word should be, leave it and list it as unclear.
-5. "Unclear from input" covers only garbled, missing or conflicting passages in the source.
-6. Omit any section or line the source cannot support.
--->
+### 1. Overview
 
-## 🗂️ Topics covered
+[3 to 5 sentences on the main story and recurring themes.]
 
-1. [Topic 1]
-2. [Topic 2]
-3. [Topic 3]
+### 2. Timeline
 
-## ⏳ Timeline
-<!-- Only for sources with dates. Delete otherwise. -->
+Oldest first, 25 to 40 rows for a long transcript, with every era represented.
 
-| Date | Event |
-|---|---|
-| [Date as stated] | [Event] |
+| Date (as stated) | Region | Event |
+|---|---|---|
+| [date] | [region] | [event] |
 
-## 📝 Key summary
+### 3. Notes by era
 
-### Topic 1: [Name]
-- **[Key idea]:** [One line]
-- **[Key idea]:** [One line]
-- **[Example from the source]:** [One line]
+Repeat this block for: early civilizations; classical age; medieval age; Renaissance and exploration; revolutions and empires; 20th century to today.
 
-**❓ Unclear from input (please check)**
-- [ ] "[Quote the passage]": [what is garbled, missing or conflicting]
+#### [Era name]
 
----
+- **Key idea:** [one main development and why it mattered, according to the source]
+- **Europe:** [points]
+- **Middle East:** [points]
+- **Asia:** [points]
+- **Africa:** [points]
+- **Americas and Pacific:** [points]
+- **Example from the source:** [one specific event, person or object]
 
-### Topic 2: [Name]
-- **[Key idea]:** [One line]
-- **[Key idea]:** [One line]
-- **[Example from the source]:** [One line]
+If the source says nothing about a region in an era, drop that line.
 
-**❓ Unclear from input (please check)**
-- [ ] "[Quote the passage]": [what is garbled, missing or conflicting]
+### 4. Connections
 
-<!-- Copy a topic block for each extra topic. If nothing is unclear, write "None noted". -->
+[3 to 5 links the source makes across regions or eras, such as trade, religion, technology or disease.]
 
----
+### 5. Test yourself
 
-## 🧠 Test yourself (optional)
-<!-- Each answer must be found in the notes above. -->
+Write 6 to 8 questions, at least one per era. Mix recall, cause and effect, and comparison. Answers must come only from the source.
 
-1. [Question]
-2. [Question]
-3. [Question]
+1. **Q:** [question]
+   **A:** [answer]
 
-## ✔️ Final check
+### 6. Unclear or doubtful items
 
-- [ ] Every point can be traced to the source
-- [ ] Corrections are tagged
-- [ ] Topics covered matches the summary headings
+| Source says | Problem | How the notes handle it |
+|---|---|---|
+| [wording] | [garbled, contradictory or doubtful] | [corrected, tagged or left out] |
+
+### 7. Omissions
+
+[Subjects in the transcript that were left out, and why.]
+
+## Final check
+
+Complete this before delivering. Report each item as pass or fail with a short reason, and fix every fail.
+
+- [ ] Every name, date and number was found in the transcript.
+- [ ] Every part of the transcript is covered or listed under Omissions.
+- [ ] The timeline is in order, and its dates match the notes.
+- [ ] Every listed topic has matching notes, through to the modern day.
+- [ ] All corrections and doubtful claims are tagged.
+- [ ] Every test answer is supported by the notes.

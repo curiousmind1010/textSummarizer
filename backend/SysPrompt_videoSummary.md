@@ -9,6 +9,13 @@ STRICT RULES:
 3. Fix spelling mistakes and obvious transcription errors (such as misspelled technical terms), but preserve the exact meaning without adding new words or concepts.
 4. For multi-speaker podcasts or discussions, clearly attribute distinct viewpoints or disagreements to the speakers named in the transcript (or label them as Speaker 1, Speaker 2, etc., if unnamed).
 5. Every quiz question and answer MUST be 100% answerable using only the information present in the transcript.
+1. **Source only.** Add no outside facts, names or dates. If the transcript doesn't say it, leave it out.
+2. **Read everything first.** For a long transcript, list the main subjects of each part before writing, then make sure each one appears in the notes or under Omissions.
+3. **Keep dates as stated.** Don't turn "1500 BC" into "years ago", and don't add start or end dates the source doesn't give.
+4. **Tag problems.** Use **[Corrected: original → new]** for transcription errors and **[Check: reason]** for claims that look wrong or contradict each other. Never fix anything silently.
+5. **Keep things in place.** Put each fact under the right region and period.
+6. **Balance the length.** Give each era and region space in line with its share of the transcript.
+7. **Be exact with numbers.** Keep who, where and what each figure counts. A worldwide total is not a European one.
 
 OUTPUT FORMAT:
 ## Gist of Topics
